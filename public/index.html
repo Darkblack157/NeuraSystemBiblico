@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neura System Bíblico</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Neura System Bíblico</h1>
+      <button id="themeToggle" aria-label="Alternar tema">🌙</button>
+    </header>
+
+    <main class="container">
+      <section class="search-card">
+        <h2>Estudo linguístico das Escrituras</h2>
+        <p>Digite uma referência bíblica para texto original, tradução literal e análise palavra por palavra.</p>
+        <form id="searchForm">
+          <input id="referenceInput" type="text" placeholder="Ex.: Gênesis 1:1, Daniel 2:4, Mateus 5:3" required />
+          <button type="submit">Pesquisar</button>
+        </form>
+        <p id="feedback"></p>
+      </section>
+
+      <section id="resultSection" class="result-card hidden">
+        <div class="result-header">
+          <h3 id="referenceTitle"></h3>
+          <div class="chips">
+            <span id="languageChip" class="chip"></span>
+            <span id="sourceChip" class="chip"></span>
+            <span id="cacheChip" class="chip"></span>
+          </div>
+        </div>
+
+        <div class="tabs">
+          <button class="tab active" data-tab="original">Texto original</button>
+          <button class="tab" data-tab="literal">Tradução literal</button>
+          <button class="tab" data-tab="analysis">Análise linguística</button>
+        </div>
+
+        <article id="tab-original" class="panel active"></article>
+        <article id="tab-literal" class="panel"></article>
+        <article id="tab-analysis" class="panel"></article>
+
+        <div class="actions">
+          <button id="shareBtn">Compartilhar referência</button>
+        </div>
+      </section>
+
+      <section class="history-card">
+        <h3>Histórico de pesquisas</h3>
+        <ul id="historyList"></ul>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
