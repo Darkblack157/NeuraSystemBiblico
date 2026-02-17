@@ -1,0 +1,89 @@
+{
+  "Genesis 1:1": {
+    "book": "Genesis",
+    "chapter": 1,
+    "verse": 1,
+    "language": "Hebraico",
+    "source": "Texto massorético (BHS)",
+    "originalText": "בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ",
+    "analysis": [
+      {"word": "בְּרֵאשִׁית", "transliteration": "Bereshit", "pos": "Substantivo (estado construto)", "literal": "no princípio", "semantic": "início absoluto da narrativa criacional"},
+      {"word": "בָּרָא", "transliteration": "bara", "pos": "Verbo qal perfeito 3ms", "literal": "criou", "semantic": "ato criador soberano"},
+      {"word": "אֱלֹהִים", "transliteration": "Elohim", "pos": "Substantivo masculino plural (singular semântico)", "literal": "Elohim", "semantic": "nome/título divino no contexto criacional", "properName": true},
+      {"word": "אֵת", "transliteration": "et", "pos": "Partícula de objeto direto", "literal": "[marcador]", "semantic": "introduz objeto direto definido"},
+      {"word": "הַשָּׁמַיִם", "transliteration": "ha-shamayim", "pos": "Substantivo masculino plural", "literal": "os céus", "semantic": "dimensão celeste/alturas"},
+      {"word": "וְאֵת", "transliteration": "ve-et", "pos": "Conjunção + partícula", "literal": "e [marcador]", "semantic": "coordenação do segundo objeto"},
+      {"word": "הָאָרֶץ", "transliteration": "ha-aretz", "pos": "Substantivo feminino singular", "literal": "a terra", "semantic": "mundo habitável/domínio terrestre"}
+    ]
+  },
+  "Psalms 23:1": {
+    "book": "Psalms",
+    "chapter": 23,
+    "verse": 1,
+    "language": "Hebraico",
+    "source": "Texto massorético (BHS)",
+    "originalText": "יְהוָה רֹעִי לֹא אֶחְסָר",
+    "analysis": [
+      {"word": "יְהוָה", "transliteration": "YHWH", "pos": "Nome próprio divino", "literal": "YHWH", "semantic": "nome pactual do Deus de Israel", "properName": true},
+      {"word": "רֹעִי", "transliteration": "ro'i", "pos": "Substantivo + sufixo 1cs", "literal": "meu pastor", "semantic": "imagem de cuidado e direção"},
+      {"word": "לֹא", "transliteration": "lo", "pos": "Partícula negativa", "literal": "não", "semantic": "negação enfática"},
+      {"word": "אֶחְסָר", "transliteration": "echsar", "pos": "Verbo qal imperfeito 1cs", "literal": "carecerei", "semantic": "ausência de falta sob provisão divina"}
+    ]
+  },
+  "Daniel 2:4": {
+    "book": "Daniel",
+    "chapter": 2,
+    "verse": 4,
+    "language": "Aramaico",
+    "source": "Texto massorético (seção aramaica)",
+    "originalText": "וַיְדַבְּרוּ כַשְׂדָּיִין לְמַלְכָּא אֲרָמִית",
+    "analysis": [
+      {"word": "וַיְדַבְּרוּ", "transliteration": "vayedabberu", "pos": "Verbo peal perfeito 3mp", "literal": "e falaram", "semantic": "início do discurso dos caldeus"},
+      {"word": "כַשְׂדָּיִין", "transliteration": "kasdayin", "pos": "Substantivo gentílico plural", "literal": "caldeus", "semantic": "classe sapiencial babilônica"},
+      {"word": "לְמַלְכָּא", "transliteration": "le-malka", "pos": "Preposição + substantivo", "literal": "ao rei", "semantic": "destinatário direto da fala"},
+      {"word": "אֲרָמִית", "transliteration": "aramit", "pos": "Advérbio/indicador linguístico", "literal": "em aramaico", "semantic": "mudança explícita de idioma textual"}
+    ]
+  },
+  "Matthew 5:3": {
+    "book": "Matthew",
+    "chapter": 5,
+    "verse": 3,
+    "language": "Grego",
+    "source": "SBL Greek New Testament",
+    "originalText": "Μακάριοι οἱ πτωχοὶ τῷ πνεύματι, ὅτι αὐτῶν ἐστιν ἡ βασιλεία τῶν οὐρανῶν.",
+    "analysis": [
+      {"word": "Μακάριοι", "transliteration": "Makarioi", "pos": "Adjetivo nominativo plural", "literal": "bem-aventurados", "semantic": "estado de favor/benção"},
+      {"word": "οἱ", "transliteration": "hoi", "pos": "Artigo definido nominativo plural", "literal": "os", "semantic": "define o grupo alvo"},
+      {"word": "πτωχοὶ", "transliteration": "ptōchoi", "pos": "Adjetivo/substantivo nominativo plural", "literal": "pobres", "semantic": "carência profunda, dependência"},
+      {"word": "τῷ", "transliteration": "tō", "pos": "Artigo dativo singular", "literal": "no", "semantic": "marca esfera de referência"},
+      {"word": "πνεύματι", "transliteration": "pneumati", "pos": "Substantivo dativo singular", "literal": "espírito", "semantic": "dimensão interior/humildade"},
+      {"word": "ὅτι", "transliteration": "hoti", "pos": "Conjunção causal", "literal": "porque", "semantic": "introduz motivo da bem-aventurança"},
+      {"word": "αὐτῶν", "transliteration": "autōn", "pos": "Pronome genitivo plural", "literal": "deles", "semantic": "posse/pertença"},
+      {"word": "ἐστιν", "transliteration": "estin", "pos": "Verbo presente 3s", "literal": "é", "semantic": "afirmação atual"},
+      {"word": "ἡ", "transliteration": "hē", "pos": "Artigo nominativo singular", "literal": "a", "semantic": "define o substantivo principal"},
+      {"word": "βασιλεία", "transliteration": "basileia", "pos": "Substantivo nominativo singular", "literal": "reino", "semantic": "governo/autoridade real"},
+      {"word": "τῶν", "transliteration": "tōn", "pos": "Artigo genitivo plural", "literal": "dos", "semantic": "introduz complemento genitivo"},
+      {"word": "οὐρανῶν", "transliteration": "ouranōn", "pos": "Substantivo genitivo plural", "literal": "céus", "semantic": "domínio celestial"}
+    ]
+  },
+  "John 1:1": {
+    "book": "John",
+    "chapter": 1,
+    "verse": 1,
+    "language": "Grego",
+    "source": "SBL Greek New Testament",
+    "originalText": "Ἐν ἀρχῇ ἦν ὁ Λόγος, καὶ ὁ Λόγος ἦν πρὸς τὸν Θεόν, καὶ Θεὸς ἦν ὁ Λόγος.",
+    "analysis": [
+      {"word": "Ἐν", "transliteration": "En", "pos": "Preposição", "literal": "em", "semantic": "marca localização temporal"},
+      {"word": "ἀρχῇ", "transliteration": "archē", "pos": "Substantivo dativo singular", "literal": "princípio", "semantic": "origem temporal/absoluta"},
+      {"word": "ἦν", "transliteration": "ēn", "pos": "Verbo imperfeito 3s", "literal": "era", "semantic": "existência contínua no passado"},
+      {"word": "ὁ", "transliteration": "ho", "pos": "Artigo nominativo singular", "literal": "o", "semantic": "define sujeito"},
+      {"word": "Λόγος", "transliteration": "Logos", "pos": "Substantivo nominativo singular", "literal": "Logos", "semantic": "autoexpressão divina racional", "properName": true},
+      {"word": "καὶ", "transliteration": "kai", "pos": "Conjunção", "literal": "e", "semantic": "coordenação"},
+      {"word": "πρὸς", "transliteration": "pros", "pos": "Preposição", "literal": "com/junto a", "semantic": "relação pessoal voltada"},
+      {"word": "τὸν", "transliteration": "ton", "pos": "Artigo acusativo singular", "literal": "o", "semantic": "marca objeto"},
+      {"word": "Θεόν", "transliteration": "Theon", "pos": "Substantivo acusativo singular", "literal": "Theon", "semantic": "referência a Deus", "properName": true},
+      {"word": "Θεὸς", "transliteration": "Theos", "pos": "Substantivo nominativo singular", "literal": "Theos", "semantic": "predicado de natureza divina", "properName": true}
+    ]
+  }
+}

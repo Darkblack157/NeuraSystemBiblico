@@ -1,0 +1,97 @@
+:root {
+  --bg: #f3f6fb;
+  --surface: #ffffff;
+  --text: #1c2738;
+  --muted: #5b6a80;
+  --accent: #2f66f5;
+  --border: #dbe4f5;
+}
+
+html[data-theme='dark'] {
+  --bg: #0f1726;
+  --surface: #192235;
+  --text: #f2f5fb;
+  --muted: #b4bfd6;
+  --accent: #78a4ff;
+  --border: #30405e;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.2rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+  position: sticky;
+  top: 0;
+}
+.topbar h1 { font-size: 1.2rem; margin: 0; }
+#themeToggle, button {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  border-radius: .7rem;
+  padding: .6rem .9rem;
+  cursor: pointer;
+}
+.container {
+  max-width: 980px;
+  margin: 1rem auto;
+  padding: 0 1rem 2rem;
+  display: grid;
+  gap: 1rem;
+}
+.search-card, .result-card, .history-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  padding: 1rem;
+}
+form { display: flex; gap: .7rem; flex-wrap: wrap; }
+input {
+  flex: 1;
+  min-width: 230px;
+  padding: .7rem .8rem;
+  border-radius: .7rem;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: inherit;
+}
+.hidden { display: none; }
+.tabs { display: flex; gap: .5rem; margin: 1rem 0; overflow: auto; }
+.tab.active { background: var(--accent); color: white; border-color: var(--accent); }
+.panel { display: none; line-height: 1.8; }
+.panel.active { display: block; }
+.word {
+  display: inline-block;
+  margin-right: .35rem;
+  padding: .15rem .3rem;
+  border-radius: .4rem;
+}
+.word:hover { background: rgba(47, 102, 245, .18); }
+.chips { display: flex; gap: .4rem; flex-wrap: wrap; }
+.chip {
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: .2rem .55rem;
+  color: var(--muted);
+  font-size: .85rem;
+}
+ul { margin: 0; padding-left: 1.1rem; }
+li { margin: .4rem 0; }
+#feedback { color: var(--muted); min-height: 1.3rem; }
+@media (max-width: 640px) {
+  .topbar h1 { font-size: 1rem; }
+  .container { padding: 0 .7rem 1rem; }
+}
+
+table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+th, td { border-bottom: 1px solid var(--border); padding: .5rem; text-align: left; vertical-align: top; }
